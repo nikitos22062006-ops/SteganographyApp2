@@ -1,0 +1,123 @@
+�ERROR StatusConsoleListener Could not create plugin of type class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile
+� org.apache.logging.log4j.core.config.ConfigurationException: Configuration has multiple incompatible Appenders pointing to the same resource 'logs/steganography.log'
+]	at org.apache.logging.log4j.core.appender.AbstractManager.narrow(AbstractManager.java:200)
+s	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager.getFileManager(RollingFileManager.java:217)
+l	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:135)
+k	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:62)
+c	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:123)
+t	at org.apache.logging.log4j.core.config.AbstractConfiguration.createPluginObject(AbstractConfiguration.java:1138)
+u	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1063)
+u	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1055)
+l	at org.apache.logging.log4j.core.config.AbstractConfiguration.doConfigure(AbstractConfiguration.java:664)
+k	at org.apache.logging.log4j.core.config.AbstractConfiguration.initialize(AbstractConfiguration.java:258)
+f	at org.apache.logging.log4j.core.config.AbstractConfiguration.start(AbstractConfiguration.java:304)
+Z	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:621)
+U	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+U	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+O	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+e	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+d	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+I	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+H	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+Q	at com.steganography.SteganographyEngine.<clinit>(SteganographyEngine.java:14)
+V	at com.steganography.SteganographyEngineTest.setUp(SteganographyEngineTest.java:19)
+k	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+@	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+Z	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+Y	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+X	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+W	at org.junit.internal.runners.statements.RunBefores.invokeMethod(RunBefores.java:33)
+S	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+F	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Z	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+C	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+X	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+W	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+A	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+E	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+G	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+E	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+F	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+F	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+?	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+v	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.runTestClass(JUnitTestClassExecutor.java:122)
+p	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:68)
+p	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:43)
+�	at org.gradle.api.internal.tasks.testing.junit.AbstractJUnitTestClassProcessor.processTestClass(AbstractJUnitTestClassProcessor.java:61)
+u	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.processTestClass(SuiteTestClassProcessor.java:54)
+k	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+@	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+Z	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+Z	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+j	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+y	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+D	at jdk.proxy1/jdk.proxy1.$Proxy4.processTestClass(Unknown Source)
+X	at org.gradle.api.internal.tasks.testing.worker.TestWorker$2.run(TestWorker.java:183)
+o	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+Z	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+Y	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+k	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+�	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+�	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+^	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+_	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+PERROR StatusConsoleListener Null object returned for RollingFile in Appenders.
+kERROR StatusConsoleListener Unable to locate appender "RollingFile" for logger config "com.steganography"
+�00:09:57.162 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
+�00:09:57.162 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
+w00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
+w00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
+�00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
+�00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
+y00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 20
+y00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 20
+�00:09:57.189 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 11 символов
+�00:09:57.189 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 11 символов
+�00:09:57.195 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+�00:09:57.195 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+v00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+v00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+�00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+�00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+y00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+x00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 5
+x00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 5
+�00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 5 символов
+�00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 5 символов
+�00:09:57.200 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 10000 символов
+�00:09:57.200 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 10000 символов
+o00:09:57.201 [ERROR] com.steganography.SteganographyEngine - Сообщение слишком большое
+o00:09:57.201 [ERROR] com.steganography.SteganographyEngine - Сообщение слишком большое
+�00:09:57.206 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 57 символов
+�00:09:57.206 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 57 символов
+w00:09:57.207 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 57
+w00:09:57.207 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 57
+�00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 488
+�00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 488
+y00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 57
+y00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 57
+�00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 57 символов
+�00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 57 символов
+�00:09:57.209 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+�00:09:57.209 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+v00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+v00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+�00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+�00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+�00:09:57.213 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 0 символов
+�00:09:57.213 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 0 символов
+v00:09:57.215 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 0
+v00:09:57.215 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 0
+�00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 32
+�00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 32
+y00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+y00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+x00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
+x00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
+x00:09:57.216 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
+x00:09:57.216 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0

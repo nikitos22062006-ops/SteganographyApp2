@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Class com.steganography.SteganographyEngineTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class com.steganography.SteganographyEngineTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.steganography.html">com.steganography</a> &gt; SteganographyEngineTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">6</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">1</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.497s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox failures" id="successRate">
+<div class="percent">83%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Failed tests</a>
+</li>
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Failed tests</h2>
+<div class="test">
+<a name="testEmptyMessage"></a>
+<h3 class="failures">testEmptyMessage</h3>
+<span class="code">
+<pre>java.lang.IllegalArgumentException: Некорректные данные в изображении
+	at com.steganography.SteganographyEngine.decodeMessage(SteganographyEngine.java:82)
+	at com.steganography.SteganographyEngineTest.testEmptyMessage(SteganographyEngineTest.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.runTestClass(JUnitTestClassExecutor.java:122)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:68)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:43)
+	at org.gradle.api.internal.tasks.testing.junit.AbstractJUnitTestClassProcessor.processTestClass(AbstractJUnitTestClassProcessor.java:61)
+	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.processTestClass(SuiteTestClassProcessor.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.processTestClass(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$2.run(TestWorker.java:183)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+</pre>
+</span>
+</div>
+</div>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">testDecodeLongMessage</td>
+<td class="success">0.004s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testDecodeSimpleMessage</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="failures">testEmptyMessage</td>
+<td class="failures">0.009s</td>
+<td class="failures">failed</td>
+</tr>
+<tr>
+<td class="success">testEncodeSimpleMessage</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testMessageTooLarge</td>
+<td class="success">0.005s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testUnicodeMessage</td>
+<td class="success">0.470s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>ERROR StatusConsoleListener Could not create plugin of type class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile
+ org.apache.logging.log4j.core.config.ConfigurationException: Configuration has multiple incompatible Appenders pointing to the same resource 'logs/steganography.log'
+	at org.apache.logging.log4j.core.appender.AbstractManager.narrow(AbstractManager.java:200)
+	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager.getFileManager(RollingFileManager.java:217)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:135)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:62)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:123)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createPluginObject(AbstractConfiguration.java:1138)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1063)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1055)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.doConfigure(AbstractConfiguration.java:664)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.initialize(AbstractConfiguration.java:258)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.start(AbstractConfiguration.java:304)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:621)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at com.steganography.SteganographyEngine.&lt;clinit&gt;(SteganographyEngine.java:14)
+	at com.steganography.SteganographyEngineTest.setUp(SteganographyEngineTest.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.RunBefores.invokeMethod(RunBefores.java:33)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.runTestClass(JUnitTestClassExecutor.java:122)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:68)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestClassExecutor.execute(JUnitTestClassExecutor.java:43)
+	at org.gradle.api.internal.tasks.testing.junit.AbstractJUnitTestClassProcessor.processTestClass(AbstractJUnitTestClassProcessor.java:61)
+	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.processTestClass(SuiteTestClassProcessor.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.processTestClass(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$2.run(TestWorker.java:183)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+ERROR StatusConsoleListener Null object returned for RollingFile in Appenders.
+ERROR StatusConsoleListener Unable to locate appender &quot;RollingFile&quot; for logger config &quot;com.steganography&quot;
+00:09:57.162 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
+00:09:57.162 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
+00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
+00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
+00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
+00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
+00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 20
+00:09:57.188 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 20
+00:09:57.189 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 11 символов
+00:09:57.189 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 11 символов
+00:09:57.195 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+00:09:57.195 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.197 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 5
+00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 5
+00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 5 символов
+00:09:57.198 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 5 символов
+00:09:57.200 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 10000 символов
+00:09:57.200 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 10000 символов
+00:09:57.201 [ERROR] com.steganography.SteganographyEngine - Сообщение слишком большое
+00:09:57.201 [ERROR] com.steganography.SteganographyEngine - Сообщение слишком большое
+00:09:57.206 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 57 символов
+00:09:57.206 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 57 символов
+00:09:57.207 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 57
+00:09:57.207 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 57
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 488
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 488
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 57
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 57
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 57 символов
+00:09:57.208 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 57 символов
+00:09:57.209 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+00:09:57.209 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 5 символов
+00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 5
+00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+00:09:57.211 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 72
+00:09:57.213 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 0 символов
+00:09:57.213 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 0 символов
+00:09:57.215 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 0
+00:09:57.215 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 0
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 32
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 32
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
+00:09:57.216 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
+00:09:57.216 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
+00:09:57.216 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.0.0</a> at 12 дек. 2025 г., 00:09:57</p>
+</div>
+</div>
+</body>
+</html>
