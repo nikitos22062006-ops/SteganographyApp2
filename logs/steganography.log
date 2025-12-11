@@ -483,3 +483,6 @@ java.lang.IllegalArgumentException: Сообщение слишком больш
 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2025-12-12 02:25:47.245 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
+2025-12-12 02:25:47.416 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
+2025-12-12 02:25:47.544 [INFO ] com.steganography.Main - GUI окно открыто
