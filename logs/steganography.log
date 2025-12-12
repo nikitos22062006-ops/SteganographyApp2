@@ -1,21 +1,21 @@
-22:08:05.830 [main] INFO  com.steganography.Main - 🚀 Steganography Application Started
-22:16:39.197 [main] INFO  com.steganography.Main - 🚀 Steganography Application Started
+22:08:05.830 [main] INFO  com.steganography.Main - Steganography Application Started
+22:16:39.197 [main] INFO  com.steganography.Main -  Steganography Application Started
 2025-12-11 22:39:29.490 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
-2025-12-11 22:39:30.124 [INFO ] com.steganography.ui.SteganographyUI - 🚀 GUI приложение инициализировано
-2025-12-11 22:39:30.921 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 22:39:30.124 [INFO ] com.steganography.ui.SteganographyUI -  GUI приложение инициализировано
+2025-12-11 22:39:30.921 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 22:41:41.550 [INFO ] com.steganography.ImageProcessor - Загрузка изображения: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
 2025-12-11 22:41:41.561 [INFO ] com.steganography.ImageProcessor - Изображение загружено. Размер: 512x512
 2025-12-11 22:41:41.602 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
 2025-12-11 22:41:41.602 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:41:41.603 [INFO ] com.steganography.ui.SteganographyUI - ✅ Изображение загружено: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
+2025-12-11 22:41:41.603 [INFO ] com.steganography.ui.SteganographyUI -  Изображение загружено: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
 2025-12-11 22:44:13.804 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
-2025-12-11 22:44:14.619 [INFO ] com.steganography.ui.SteganographyUI - 🚀 GUI приложение инициализировано
-2025-12-11 22:44:15.419 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 22:44:14.619 [INFO ] com.steganography.ui.SteganographyUI -  GUI приложение инициализировано
+2025-12-11 22:44:15.419 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 22:44:23.753 [INFO ] com.steganography.ImageProcessor - Загрузка изображения: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
 2025-12-11 22:44:23.761 [INFO ] com.steganography.ImageProcessor - Изображение загружено. Размер: 512x512
 2025-12-11 22:44:23.792 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
 2025-12-11 22:44:23.793 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:44:23.793 [INFO ] com.steganography.ui.SteganographyUI - ✅ Изображение загружено: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
+2025-12-11 22:44:23.793 [INFO ] com.steganography.ui.SteganographyUI -  Изображение загружено: C:\Users\User\Downloads\blue-bmp-16-bit.bmp
 2025-12-11 22:44:37.685 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
 2025-12-11 22:44:38.202 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
 2025-12-11 22:44:38.306 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
@@ -50,30 +50,30 @@
 2025-12-11 22:44:47.278 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 17
 2025-12-11 22:44:47.278 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 168
 2025-12-11 22:44:47.294 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:44:47.295 [INFO ] com.steganography.ui.SteganographyUI - ✅ Сообщение закодировано успешно
+2025-12-11 22:44:47.295 [INFO ] com.steganography.ui.SteganographyUI -  Сообщение закодировано успешно
 2025-12-11 22:45:04.285 [INFO ] com.steganography.ImageProcessor - Сохранение изображения: C:\Users\User\Desktop\ПРАКТИКИ ТЕОР ИНФ\encoded_image.bmp
 2025-12-11 22:45:04.303 [INFO ] com.steganography.ImageProcessor - Изображение успешно сохранено
-2025-12-11 22:45:04.303 [INFO ] com.steganography.ui.SteganographyUI - ✅ Кодированное изображение сохранено
+2025-12-11 22:45:04.303 [INFO ] com.steganography.ui.SteganographyUI -  Кодированное изображение сохранено
 2025-12-11 22:45:07.976 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
 2025-12-11 22:45:07.976 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 17
 2025-12-11 22:45:07.977 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 9 символов
 2025-12-11 22:45:07.977 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:45:07.977 [INFO ] com.steganography.ui.SteganographyUI - ✅ Сообщение декодировано успешно
+2025-12-11 22:45:07.977 [INFO ] com.steganography.ui.SteganographyUI -  Сообщение декодировано успешно
 2025-12-11 22:45:12.252 [INFO ] com.steganography.ImageProcessor - Извлечение младших битов
 2025-12-11 22:45:12.260 [INFO ] com.steganography.ImageProcessor - Младшие биты успешно извлечены
 2025-12-11 22:45:20.576 [INFO ] com.steganography.ImageProcessor - Сохранение изображения: C:\Users\User\Desktop\lsb_visualization.bmp
 2025-12-11 22:45:20.588 [INFO ] com.steganography.ImageProcessor - Изображение успешно сохранено
-2025-12-11 22:45:20.588 [INFO ] com.steganography.ui.SteganographyUI - ✅ LSB визуализация сохранена
+2025-12-11 22:45:20.588 [INFO ] com.steganography.ui.SteganographyUI -  LSB визуализация сохранена
 2025-12-11 22:46:04.944 [INFO ] com.steganography.ImageProcessor - Загрузка изображения: C:\Users\User\Desktop\ПРАКТИКИ ТЕОР ИНФ\encoded_image.bmp
 2025-12-11 22:46:04.945 [INFO ] com.steganography.ImageProcessor - Изображение загружено. Размер: 512x512
 2025-12-11 22:46:04.956 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
 2025-12-11 22:46:04.956 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:46:04.956 [INFO ] com.steganography.ui.SteganographyUI - ✅ Изображение загружено: C:\Users\User\Desktop\ПРАКТИКИ ТЕОР ИНФ\encoded_image.bmp
+2025-12-11 22:46:04.956 [INFO ] com.steganography.ui.SteganographyUI -  Изображение загружено: C:\Users\User\Desktop\ПРАКТИКИ ТЕОР ИНФ\encoded_image.bmp
 2025-12-11 22:46:09.010 [INFO ] com.steganography.SteganographyEngine - Начало декодирования сообщения
 2025-12-11 22:46:09.010 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 17
 2025-12-11 22:46:09.010 [INFO ] com.steganography.SteganographyEngine - Декодирование завершено. Размер: 9 символов
 2025-12-11 22:46:09.010 [INFO ] com.steganography.ImageProcessor - Максимальный размер сообщения: 32768 байт
-2025-12-11 22:46:09.010 [INFO ] com.steganography.ui.SteganographyUI - ✅ Сообщение декодировано успешно
+2025-12-11 22:46:09.010 [INFO ] com.steganography.ui.SteganographyUI -  Сообщение декодировано успешно
 2025-12-11 22:53:45.268 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-11 22:53:45.290 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-11 22:53:45.291 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
@@ -104,8 +104,8 @@
 2025-12-11 22:53:45.354 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
 2025-12-11 22:53:45.355 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
 2025-12-11 22:54:06.480 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
-2025-12-11 22:54:06.622 [INFO ] com.steganography.ui.SteganographyUI - 🚀 GUI приложение инициализировано
-2025-12-11 22:54:06.950 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 22:54:06.622 [INFO ] com.steganography.ui.SteganographyUI -  GUI приложение инициализировано
+2025-12-11 22:54:06.950 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 22:59:49.430 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-11 22:59:49.465 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-11 22:59:49.468 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
@@ -136,8 +136,8 @@
 2025-12-11 22:59:49.561 [INFO ] com.steganography.SteganographyEngine - Декодирована длина сообщения: 0
 2025-12-11 22:59:49.561 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
 2025-12-11 23:00:04.404 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
-2025-12-11 23:00:05.074 [INFO ] com.steganography.ui.SteganographyUI - 🚀 GUI приложение инициализировано
-2025-12-11 23:00:05.713 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 23:00:05.074 [INFO ] com.steganography.ui.SteganographyUI -  GUI приложение инициализировано
+2025-12-11 23:00:05.713 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 23:03:37.432 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-11 23:03:37.471 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-11 23:03:37.473 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
@@ -169,7 +169,7 @@
 2025-12-11 23:03:37.564 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
 2025-12-11 23:03:55.928 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
 2025-12-11 23:03:56.288 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
-2025-12-11 23:03:56.878 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 23:03:56.878 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 23:05:06.209 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-11 23:05:06.238 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-11 23:05:06.241 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
@@ -201,7 +201,7 @@
 2025-12-11 23:05:06.298 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
 2025-12-11 23:05:16.608 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
 2025-12-11 23:05:16.915 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
-2025-12-11 23:05:17.139 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-11 23:05:17.139 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-11 23:31:40.218 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-11 23:31:40.242 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-11 23:31:40.243 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
@@ -233,13 +233,13 @@
 2025-12-11 23:31:40.333 [ERROR] com.steganography.SteganographyEngine - Некорректная длина сообщения: 0
 2025-12-12 00:06:38.834 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
 2025-12-12 00:06:38.979 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
-2025-12-12 00:06:39.277 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-12 00:06:39.277 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-12 00:07:16.556 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
 2025-12-12 00:07:16.714 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
-2025-12-12 00:07:16.819 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-12 00:07:16.819 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-12 00:07:53.923 [INFO ] com.steganography.Main - === Запуск приложения Стеганографии ===
 2025-12-12 00:07:54.067 [INFO ] com.steganography.ui.SteganographyUI - GUI приложение инициализировано
-2025-12-12 00:07:54.178 [INFO ] com.steganography.Main - ✅ GUI окно открыто
+2025-12-12 00:07:54.178 [INFO ] com.steganography.Main -  GUI окно открыто
 2025-12-12 00:09:57.162 [INFO ] com.steganography.SteganographyEngine - Начало кодирования сообщения. Размер: 11 символов
 2025-12-12 00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование длины сообщения: 20
 2025-12-12 00:09:57.187 [INFO ] com.steganography.SteganographyEngine - Кодирование завершено. Всего закодировано битов: 192
